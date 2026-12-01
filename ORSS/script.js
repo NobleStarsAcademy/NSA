@@ -44,7 +44,7 @@ const pupilDatabase = {
     //'AKPAN-Kindergaten1-FirstTerm-S2627': '',
     'ADEWUMI-Kindergaten1-FirstTerm-S2627': 'https://drive.google.com/file/d/1q2-GLN3dPa9TkD1wcPfdhZ_Ck5r_nwRl/view?usp=drivesdk',
     'OLUBUMMO-Kindergaten1-FirstTerm-S2627': '',
-    //'OMOLEWA-Kindergaten1-FirstTerm-S2627': '',
+    //'OMOLEWA-Kindergaten1-FirstTerm-S2627': 'https://drive.google.com/file/d/1SzE8pa9K5geYnPbauPXJ6rkhM-DdJg71/view?usp=drivesdk',
     //'ADEBOYE-Kindergaten1-FirstTerm-S2627': 'https://drive.google.com/file/d/1UvaIZelk4rfz1kdWgf-sQQoWsiH439Zz/view?usp=drivesdk',
     //'OMOLEWA-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/1IrNut65pcUF3v0N8PppYJX9IJ64OvmMu/view?usp=drivesdk',
     //'AYINDE-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/14z459n8ooOLuclX0E3Hxz0kXr6e4xVm4/view?usp=drivesdk',
