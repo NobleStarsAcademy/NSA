@@ -36,7 +36,7 @@ const pupilDatabase = {
 
     //'OBADIAH-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1RscmIzAZtz6fgtw9e1UDZqVzsq251AFM/view?usp=drivesdk',
     //'ADEKUNLE-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1CXqbD47BcYYUtP3FY0kppkQcnMIVyVKu/view?usp=drivesdk',
-    //'EWUOLA-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1vFWF9K9SMrWSU1J0j8gJv1DwuEKVl5wF/view?usp=drivesdk',
+    'EWUOLA-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1vFWF9K9SMrWSU1J0j8gJv1DwuEKVl5wF/view?usp=drivesdk',
     'OGUNLOWO-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1G2Oxp23yRNrxSBsEjEcpmz8kqrcX5nLN/view?usp=drivesdk',
     'OBI-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1nerBmKNSP5vajMb7E9yv5QMXkRMbTqRQ/view?usp=drivesdk',
     'MAKINDE-Nursery-FirstTerm-S2627': 'https://drive.google.com/file/d/1f6DyqF-2e2RtDBm3fT8iLu5oSwAiA4Qt/view?usp=drivesdk',
@@ -50,7 +50,7 @@ const pupilDatabase = {
     //'AYINDE-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/14z459n8ooOLuclX0E3Hxz0kXr6e4xVm4/view?usp=drivesdk',
     //'SIKIRU-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/1z3kNB5-gNREzWVL73m6P5dVWvsryxQIl/view?usp=drivesdk',
     'OBI-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/1N_FML-3Vos42Rgm45nHQB4ov8Erk6FBa/view?usp=drivesdk',
-    //'EWUOLA-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/16II7cXrPYYrGFTlCtr76eW3L6SYidGQB/view?usp=drivesdk',
+    'EWUOLA-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/16II7cXrPYYrGFTlCtr76eW3L6SYidGQB/view?usp=drivesdk',
     //'OKECHUKWU-Kindergaten2-FirstTerm-S2627': 'https://drive.google.com/file/d/1eNXAFu6Qb_0Gs0et0RBwTxh5W7S4PgeD/view?usp=drivesdk',
     'BABARINDE-Primary1-FirstTerm-S2627': 'https://drive.google.com/file/d/1QWmMdaNMiMRfBYho2JnKQh-bACKSv1r6/view?usp=drivesdk',
     //'OKECHUKWU-Primary1-FirstTerm-S2627': 'https://drive.google.com/file/d/18_vBAWTkcASFch2_EpZaqRV-EsMJza8L/view?usp=drivesdk',
